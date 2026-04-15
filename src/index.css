@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Teko:wght@500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  @apply bg-black text-white font-body antialiased;
+  background-image: radial-gradient(circle at 10% 0%, rgba(249, 115, 22, 0.18), transparent 30%), radial-gradient(circle at 90% 20%, rgba(239, 68, 68, 0.15), transparent 32%);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  @apply font-heading uppercase italic;
+  letter-spacing: 0.02em;
+}
